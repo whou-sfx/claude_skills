@@ -7,7 +7,7 @@ allowed-tools: mcp__obsidian-kb__read_note, mcp__obsidian-kb__write_note, mcp__o
 ---
 
 提示：$ARGUMENTS
-代码版本：!`git rev-parse --short HEAD 2>/dev/null` !`git branch --show-current 2>/dev/null`
+代码版本：!`git rev-parse --short HEAD 2>/dev/null || true` !`git branch --show-current 2>/dev/null || true`
 
 根索引（已注入）：
 !`cat ~/.claude/kb-root/_index.md 2>/dev/null || echo "KB 未初始化，请先运行 /kb-init"`

@@ -10,7 +10,7 @@ allowed-tools: Read, Write, Bash(grep:*), Bash(git:*), Bash(sed:*), Bash(awk:*),
 第一个参数为输入文件 INPUT（缺失则询问）；其余为强制纳入的概念名或 KB 目录。
 
 KB 配置：!`cat ~/.claude/kb.conf 2>/dev/null || echo "KB 未初始化，请先运行 /kb-init"`
-内核树：!`pwd` @ !`git rev-parse --short HEAD 2>/dev/null || echo "非 git 目录"` !`git branch --show-current 2>/dev/null`
+内核树：!`pwd` @ !`git rev-parse --short HEAD 2>/dev/null || echo "非 git 目录"` !`git branch --show-current 2>/dev/null || true`
 
 根索引：
 !`cat ~/.claude/kb-root/_index.md 2>/dev/null`
